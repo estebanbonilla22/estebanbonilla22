@@ -23,6 +23,30 @@ flowchart LR
   B --> A[Audit trail]
 ```
 
+## Technical responsibilities
+
+| Area | Contribution |
+| --- | --- |
+| Backend | PHP and Laravel application maintenance and feature development |
+| Inventory | Business rules, stock validation and traceability |
+| Data integrity | Consistency checks and controlled correction workflows |
+| Authorization | Role-based access and operation validation |
+| Delivery | Regression testing, change documentation and controlled deployments |
+
+## Professional timeline
+
+- July–September 2026: software engineering internship.
+- October 2026–present: software development contractor.
+
+## Engineering decisions
+
+- Keep business validation on the server, rather than relying solely on the user interface.
+- Treat inventory movements as auditable operations.
+- Prefer incremental changes and regression checks when evolving production systems.
+- Separate physical operations from business records where appropriate.
+
+These are examples of engineering focus, not a disclosure of internal architecture or a claim of measured performance improvements.
+
 ## What I learned
 
 Working on existing production software requires balancing feature delivery, data integrity, security, maintainability and operational continuity.
