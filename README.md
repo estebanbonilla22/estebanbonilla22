@@ -54,6 +54,8 @@ Desarrollo y mantenimiento de aplicaciones empresariales, reglas de negocio, val
 
 > Enterprise source code remains private. / El código empresarial permanece privado.
 
+**[Read the engineering case study / Leer caso de estudio](docs/case-study-inventory.md)**
+
 ## 05 · Engineering interests / Enfoque de ingeniería
 
 - REST APIs · Object-oriented programming · SOLID
