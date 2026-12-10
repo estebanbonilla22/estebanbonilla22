@@ -10,11 +10,24 @@
 
 ## 01 · About me / Sobre mí
 
+**Production software · Business logic · Backend architecture**
+
 I'm a software developer based in Colombia and a fifth-semester Software Engineering student at Universidad Alexander von Humboldt. I work on production software for inventory, logistics and traceability, with a focus on backend development, business logic and maintainability.
 
 Soy desarrollador de software en Colombia y estudiante de quinto semestre de Ingeniería de Software. Trabajo con aplicaciones empresariales en producción y me interesa construir soluciones seguras, mantenibles y orientadas a problemas reales.
 
-## 02 · Technology stack / Ecosistema tecnológico
+## 02 · Featured work / Proyectos destacados
+
+<p align="center">
+<a href="https://github.com/estebanbonilla22/portafolio-personal"><img src="assets/project-portafolio-personal.svg" width="48%" alt="Personal portfolio — Astro, Tailwind, GSAP"/></a>
+<a href="https://github.com/estebanbonilla22/bodega_microservicios"><img src="assets/project-bodega_microservicios.svg" width="48%" alt="Warehouse microservices — Java"/></a>
+<a href="https://github.com/estebanbonilla22/apireactiva-desplegada"><img src="assets/project-apireactiva-desplegada.svg" width="48%" alt="Reactive API — Java"/></a>
+<a href="https://github.com/estebanbonilla22/ERP"><img src="assets/project-ERP.svg" width="48%" alt="ERP — Java"/></a>
+<a href="https://github.com/estebanbonilla22/loT"><img src="assets/project-loT.svg" width="48%" alt="Cold-chain monitoring — Java"/></a>
+<a href="https://github.com/estebanbonilla22/biblioteca"><img src="assets/project-biblioteca.svg" width="48%" alt="Library management"/></a>
+</p>
+
+## 03 · Technology stack / Ecosistema tecnológico
 
 **Backend**
 
@@ -28,7 +41,7 @@ Soy desarrollador de software en Colombia y estudiante de quinto semestre de Ing
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
 
-## 03 · Professional experience / Experiencia profesional
+## 04 · Professional experience / Experiencia profesional
 
 **Software Developer · Alaska Frigoríficos**  
 Contractor / Contratista · Oct 2026 — Present
@@ -41,23 +54,18 @@ Desarrollo y mantenimiento de aplicaciones empresariales, reglas de negocio, val
 
 > Enterprise source code remains private. / El código empresarial permanece privado.
 
-## 04 · Selected projects / Proyectos destacados
-
-| Project | Focus |
-| --- | --- |
-| [Personal portfolio](https://github.com/estebanbonilla22/portafolio-personal) | Professional website · Astro, Tailwind CSS and GSAP |
-| [Warehouse microservices](https://github.com/estebanbonilla22/bodega_microservicios) | Backend · Java · Microservices |
-| [Reactive API](https://github.com/estebanbonilla22/apireactiva-desplegada) | Backend · Java · Reactive programming |
-| [ERP](https://github.com/estebanbonilla22/ERP) | Enterprise software · Java |
-| [Cold-chain monitoring](https://github.com/estebanbonilla22/loT) | Logistics monitoring · Java |
-| [Library management](https://github.com/estebanbonilla22/biblioteca) | Information management project |
-
 ## 05 · Engineering interests / Enfoque de ingeniería
 
 - REST APIs · Object-oriented programming · SOLID
 - Relational and graph databases · Business logic
 - Software architecture · Testing · Application security
 - Version control · Containerization · Deployment
+
+## 06 · GitHub activity / Actividad
+
+[Explore my contributions and public repositories](https://github.com/estebanbonilla22?tab=repositories)
+
+<p align="center"><a href="https://github.com/estebanbonilla22"><img src="https://github-readme-stats.vercel.app/api?username=estebanbonilla22&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" alt="GitHub activity statistics" width="48%"/></a><a href="https://github.com/estebanbonilla22"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=estebanbonilla22&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Languages in public repositories" width="48%"/></a></p>
 
 ---
 
