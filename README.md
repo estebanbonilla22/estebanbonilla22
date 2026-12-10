@@ -93,6 +93,13 @@ Source code and operational data are confidential. / Código y datos internos pr
 
 My contribution history is available in GitHub's native contribution graph below. Public repositories represent selected work; professional source code remains private.
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/estebanbonilla22?style=flat-square&amp;label=GitHub%20followers&amp;color=7c3aed" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/last-commit/estebanbonilla22/estebanbonilla22?style=flat-square&amp;label=Profile%20updated&amp;color=7c3aed" alt="Last profile commit"/>
+</p>
+
+[Contribution activity](https://github.com/estebanbonilla22#js-contribution-activity) · [Public repositories](https://github.com/estebanbonilla22?tab=repositories)
+
 ---
 
 <p align="center"><strong>Building software for real-world problems.</strong></p>
