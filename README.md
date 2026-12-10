@@ -16,7 +16,26 @@ I'm a software developer based in Colombia and a fifth-semester Software Enginee
 
 Soy desarrollador de software en Colombia y estudiante de quinto semestre de Ingeniería de Software. Trabajo con aplicaciones empresariales en producción y me interesa construir soluciones seguras, mantenibles y orientadas a problemas reales.
 
-## 02 · Featured work / Proyectos destacados
+## 02 · Flagship project / Proyecto principal
+
+<a href="docs/case-study-inventory.md"><img src="assets/project-alaska.svg" width="100%" alt="Alaska Frigoríficos — Enterprise inventory and traceability, professional case study"/></a>
+
+**Alaska Frigoríficos** · Software Developer (Contractor) · Oct 2026 – Present
+
+Real-world production software for cold-chain logistics and inventory management. My work focuses on maintaining and evolving business functionality, enforcing business rules, validating inventory operations and supporting reliable changes.
+
+| Engineering focus | Enfoque técnico |
+| --- | --- |
+| Inventory & traceability | Inventario y trazabilidad |
+| Domain logic & validation | Reglas de negocio y validaciones |
+| Security & access control | Seguridad y control de acceso |
+| Maintenance & evolution | Mantenimiento y evolución |
+
+**[Explore the case study / Ver caso de estudio →](docs/case-study-inventory.md)**
+
+Source code and operational data are confidential. / Código y datos internos privados.
+
+## 03 · Selected public projects / Otros proyectos públicos
 
 <p align="center">
 <a href="https://github.com/estebanbonilla22/portafolio-personal"><img src="assets/project-portafolio-personal.svg" width="48%" alt="Personal portfolio — Astro, Tailwind, GSAP"/></a>
@@ -27,7 +46,7 @@ Soy desarrollador de software en Colombia y estudiante de quinto semestre de Ing
 <a href="https://github.com/estebanbonilla22/biblioteca"><img src="assets/project-biblioteca.svg" width="48%" alt="Library management"/></a>
 </p>
 
-## 03 · Technology stack / Ecosistema tecnológico
+## 04 · Technology stack / Ecosistema tecnológico
 
 **Backend**
 
@@ -41,7 +60,7 @@ Soy desarrollador de software en Colombia y estudiante de quinto semestre de Ing
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
 
-## 04 · Professional experience / Experiencia profesional
+## 05 · Professional experience / Experiencia profesional
 
 **Software Developer · Alaska Frigoríficos**  
 Contractor / Contratista · Oct 2026 — Present
@@ -56,14 +75,14 @@ Desarrollo y mantenimiento de aplicaciones empresariales, reglas de negocio, val
 
 **[Read the engineering case study / Leer caso de estudio](docs/case-study-inventory.md)**
 
-## 05 · Engineering interests / Enfoque de ingeniería
+## 06 · Engineering interests / Enfoque de ingeniería
 
 - REST APIs · Object-oriented programming · SOLID
 - Relational and graph databases · Business logic
 - Software architecture · Testing · Application security
 - Version control · Containerization · Deployment
 
-## 06 · GitHub activity / Actividad
+## 07 · GitHub activity / Actividad
 
 [Explore my contributions and public repositories](https://github.com/estebanbonilla22?tab=repositories)
 
